@@ -1,4 +1,0 @@
- <?= $form->input('name', 'Titre', 'Text'); ?>
-    <?= $form->input('slug', 'Slug', 'Text'); ?>
-    <?= $form->textArea('content', 'Contenu'); ?>
-    <?= $form->input('created_at', 'Date', 'text'); ?>
