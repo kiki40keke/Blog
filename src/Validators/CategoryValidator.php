@@ -1,0 +1,29 @@
+<?php
+
+namespace App\Validators;
+
+use App\Table\CategoryTable;
+
+class CategoryValidator extends ValidatorBase
+{
+
+    public function __construct(array $data, CategoryTable $table, ?int $excludeId = null)
+    {
+        parent::__construct($data, $table);
+
+        $v = $this->validator;
+
+        $v->labels([
+            'name'       => 'Titre',
+            'slug'       => 'Slug',
+        ]);
+
+        $v->rule('required', ['name', 'slug']);
+        $v->rule('lengthBetween', ['name', 'slug'], 3, 500);
+
+        // Custom rules
+        $v->rule('slugFormat', 'slug');
+        $v->rule('unique', 'slug', 'slug', $excludeId);
+        $v->rule('unique', 'name', 'name', $excludeId);
+    }
+}
