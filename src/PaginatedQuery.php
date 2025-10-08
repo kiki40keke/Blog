@@ -5,6 +5,7 @@ namespace App;
 use \PDO;
 use App\URL;
 use \Exception;
+use App\Database\Connection;
 
 
 class PaginatedQuery
