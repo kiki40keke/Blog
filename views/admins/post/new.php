@@ -1,7 +1,7 @@
 <?php
 
 use App\HTML\Form;
-use App\Connection;
+use App\Database\Connection;
 use App\Models\Post;
 use App\Helpers\Date;
 use App\Helpers\Upload;

@@ -1,6 +1,5 @@
 <?php
 
-use App\Helpers\Upload;
 use App\Models\Repository\PostTable;
 use App\Database\Connection;
 

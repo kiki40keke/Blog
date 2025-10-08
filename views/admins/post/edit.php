@@ -1,7 +1,7 @@
 <?php
 
 use App\HTML\Form;
-use App\Connection;
+use App\Database\Connection;
 use App\Helpers\Upload;
 use App\Helpers\Session;
 use App\Models\Repository\PostTable;

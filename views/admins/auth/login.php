@@ -2,7 +2,7 @@
 
 use App\Auth\Auth;
 use App\HTML\Form;
-use App\Connection;
+use App\Database\Connection;
 use App\Models\User;
 use App\Helpers\Session;
 use App\Models\Repository\UserTable;

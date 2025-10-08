@@ -1,7 +1,7 @@
 <?php
 require dirname(__DIR__) . '/vendor/autoload.php';
 
-use App\Connection;
+use App\Database\Connection;
 // use the factory to create a Faker\Generator instance
 $faker = Faker\Factory::create();
 
