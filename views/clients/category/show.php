@@ -2,7 +2,7 @@
 
     use App\Connection;
 
-    use App\Table\CategoryTable;
+    use App\Models\Repository\CategoryTable;
 
     $id = (int) $params['id'];
     $slug = $params['slug'];

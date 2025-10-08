@@ -5,7 +5,7 @@ use App\Connection;
 use App\Helpers\Session;
 use App\Helpers\Hydrator;
 use App\Models\Category;
-use App\Table\CategoryTable;
+use App\Models\Repository\CategoryTable;
 use App\Validators\CategoryValidator;
 
 $link = $router->url('admin_categories');

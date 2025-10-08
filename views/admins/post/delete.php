@@ -3,7 +3,7 @@
 use App\Connection;
 use App\Helpers\Upload;
 use App\Helpers\Session;
-use App\Table\PostTable;
+use App\Models\Repository\PostTable;
 
 $link = $router->url('admin_posts');
 

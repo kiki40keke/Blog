@@ -1,7 +1,7 @@
 <?php
 
 use App\Helpers\Upload;
-use App\Table\PostTable;
+use App\Models\Repository\PostTable;
 use App\Database\Connection;
 
 $active = 'articles';

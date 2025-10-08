@@ -3,7 +3,7 @@
 namespace App\Validators;
 
 use Valitron\Validator as ValitronValidator;
-use App\Table\Table;
+use App\Models\Repository\Table;
 use finfo;
 
 abstract class ValidatorBase

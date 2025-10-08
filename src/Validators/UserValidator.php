@@ -2,7 +2,7 @@
 
 namespace App\Validators;
 
-use App\Table\UserTable;
+use App\Models\Repository\UserTable;
 use App\Models\User;
 
 class UserValidator extends ValidatorBase

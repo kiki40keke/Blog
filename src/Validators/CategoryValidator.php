@@ -2,7 +2,7 @@
 
 namespace App\Validators;
 
-use App\Table\CategoryTable;
+use App\Models\Repository\CategoryTable;
 
 class CategoryValidator extends ValidatorBase
 {

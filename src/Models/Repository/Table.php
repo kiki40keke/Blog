@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\Table;
+namespace App\Models\Repository;
 
 use PDO;
 use stdClass;
@@ -10,7 +10,7 @@ use App\Models\Post;
 use App\PaginatedQuery;
 use App\Models\Category;
 use InvalidArgumentException;
-use App\Table\Exception\NotFoundException;
+use App\Exception\NotFoundException;
 use Dom\Attr;
 
 abstract class Table

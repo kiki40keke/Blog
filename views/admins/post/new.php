@@ -6,9 +6,9 @@ use App\Models\Post;
 use App\Helpers\Date;
 use App\Helpers\Upload;
 use App\Helpers\Session;
-use App\Table\PostTable;
+use App\Models\Repository\PostTable;
 use App\Helpers\Hydrator;
-use App\Table\CategoryTable;
+use App\Models\Repository\CategoryTable;
 use App\Validators\PostValidator;
 
 $link = $router->url('admin_posts');

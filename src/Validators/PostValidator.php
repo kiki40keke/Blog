@@ -2,7 +2,7 @@
 
 namespace App\Validators;
 
-use App\Table\PostTable;
+use App\Models\Repository\PostTable;
 
 class PostValidator extends ValidatorBase
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace App\Table\Exception;
+namespace App\Exception;
 
 use Exception;
 

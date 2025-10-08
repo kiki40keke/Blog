@@ -3,7 +3,7 @@
 use App\HTML\Form;
 use App\Connection;
 use App\Helpers\Session;
-use App\Table\CategoryTable;
+use App\Models\Repository\CategoryTable;
 use App\Helpers\Hydrator;
 use App\Validators\CategoryValidator;
 use App\Validators\PostValidator;

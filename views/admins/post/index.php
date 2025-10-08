@@ -2,7 +2,7 @@
 
 use App\Connection;
 use App\Helpers\Session;
-use App\Table\PostTable;
+use App\Models\Repository\PostTable;
 
 $title = 'Liste des articles';
 $active = 'articles';

@@ -1,7 +1,7 @@
 <?php
 
 use App\Connection;
-use App\Table\PostTable;
+use App\Models\Repository\PostTable;
 
 $link = $router->url('admin_posts');
 

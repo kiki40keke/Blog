@@ -5,7 +5,7 @@ use App\HTML\Form;
 use App\Connection;
 use App\Models\User;
 use App\Helpers\Session;
-use App\Table\UserTable;
+use App\Models\Repository\UserTable;
 use App\Validators\UserValidator;
 
 Auth::requireGuest();

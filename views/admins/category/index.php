@@ -2,7 +2,7 @@
 
 use App\Connection;
 use App\Helpers\Session;
-use App\Table\CategoryTable;
+use App\Models\Repository\CategoryTable;
 
 $title = 'Liste des categories';
 $active = 'categories';

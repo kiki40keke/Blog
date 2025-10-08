@@ -2,7 +2,7 @@
 
 use App\Database\Connection;
 use App\Helpers\Upload;
-use App\Table\PostTable;
+use App\Models\Repository\PostTable;
 
 $id = (int) $params['id'];
 $slug = $params['slug'];
