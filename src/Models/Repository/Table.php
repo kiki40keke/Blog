@@ -7,7 +7,7 @@ namespace App\Models\Repository;
 use PDO;
 use stdClass;
 use App\Models\Post;
-use App\PaginatedQuery;
+use App\Database\PaginatedQuery;
 use App\Models\Category;
 use InvalidArgumentException;
 use App\Exception\NotFoundException;
