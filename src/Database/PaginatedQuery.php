@@ -3,7 +3,7 @@
 namespace App\Database;
 
 use \PDO;
-use App\URL;
+use App\Routing\URL;
 use \Exception;
 use App\Database\Connection;
 

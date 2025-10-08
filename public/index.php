@@ -5,7 +5,7 @@ declare(strict_types=1);
 require '../vendor/autoload.php';
 
 
-use App\Router;
+use App\Routing\Router;
 
 /** Dossier absolu sur le disque */
 const ABS_DIR = __DIR__ . DIRECTORY_SEPARATOR . 'img' . DIRECTORY_SEPARATOR . 'post';
